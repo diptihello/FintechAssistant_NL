@@ -29,7 +29,7 @@
   "total_sources": 5,
   "total_chunks": 65,
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
-  "last_full_ingestion": "2026-12-09T18:13:42.510715",
-  "last_scrape_date": "2026-12-09",
+  "last_full_ingestion": "2026-12-10T20:00:38.769230",
+  "last_scrape_date": "2026-12-10",
   "status": "COMPLETED"
 }
